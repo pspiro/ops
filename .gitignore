@@ -1,0 +1,18 @@
+# --- Runtime / transient state (regenerated every loop) ---
+queue.lock
+wakeup
+heartbeat
+parent.log
+*.log
+PAUSED
+PAUSED-ALL
+
+# --- Large generated artifacts ---
+site-stats.json
+sentry-screenshots/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.obsidian/
